@@ -1,0 +1,32 @@
+{
+  "name": "@errfld/pi-bundle-all",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Bundle package containing all example Pi packages in this monorepo.",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "dependencies": {
+    "@errfld/pi-skill-git-helper": "workspace:*",
+    "@errfld/pi-skill-release-manager": "workspace:*",
+    "@errfld/pi-ext-hello-tool": "workspace:*",
+    "@errfld/pi-bundle-devtools": "workspace:*"
+  },
+  "bundledDependencies": [
+    "@errfld/pi-skill-git-helper",
+    "@errfld/pi-skill-release-manager",
+    "@errfld/pi-ext-hello-tool",
+    "@errfld/pi-bundle-devtools"
+  ],
+  "files": [
+    "package.json"
+  ],
+  "pi": {
+    "skills": [
+      "node_modules/@errfld/pi-skill-git-helper/skills",
+      "node_modules/@errfld/pi-skill-release-manager/skills"
+    ],
+    "extensions": [
+      "node_modules/@errfld/pi-ext-hello-tool/extensions"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@errfld/pi-ext-hello-tool",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Pi extension package with a minimal example tool.",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "files": [
+    "extensions"
+  ],
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-agent-core": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  }
+}

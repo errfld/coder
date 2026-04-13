@@ -1,0 +1,27 @@
+{
+  "name": "@errfld/pi-bundle-devtools",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Bundle package for a small Pi developer toolkit.",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "dependencies": {
+    "@errfld/pi-skill-git-helper": "workspace:*",
+    "@errfld/pi-ext-hello-tool": "workspace:*"
+  },
+  "bundledDependencies": [
+    "@errfld/pi-skill-git-helper",
+    "@errfld/pi-ext-hello-tool"
+  ],
+  "files": [
+    "package.json"
+  ],
+  "pi": {
+    "skills": [
+      "node_modules/@errfld/pi-skill-git-helper/skills"
+    ],
+    "extensions": [
+      "node_modules/@errfld/pi-ext-hello-tool/extensions"
+    ]
+  }
+}

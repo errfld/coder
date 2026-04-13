@@ -1,0 +1,24 @@
+{
+  "name": "coder",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo for separately installable Pi skills, extensions, prompts, themes, and bundle packages.",
+  "packageManager": "pnpm@10.30.3",
+  "workspaces": [
+    "packages/skills/*",
+    "packages/extensions/*",
+    "packages/prompts/*",
+    "packages/themes/*",
+    "packages/bundles/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r --if-present build",
+    "check": "pnpm -r --if-present check",
+    "publish:packages": "pnpm -r publish --access public",
+    "changeset": "changeset",
+    "version:packages": "changeset version"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.7"
+  }
+}

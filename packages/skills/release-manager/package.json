@@ -1,0 +1,14 @@
+{
+  "name": "@errfld/pi-skill-release-manager",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Pi skill package for release planning and execution.",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "files": [
+    "skills"
+  ],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}

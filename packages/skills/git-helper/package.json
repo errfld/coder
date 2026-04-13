@@ -1,0 +1,14 @@
+{
+  "name": "@errfld/pi-skill-git-helper",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Pi skill package for Git workflows.",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "files": [
+    "skills"
+  ],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
